@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Root-level dependency folders only (leading slash keeps plugins/ and assets/vendor/ tracked!)
+/vendor/
+/node_modules/
+
+# Logs & temp files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
